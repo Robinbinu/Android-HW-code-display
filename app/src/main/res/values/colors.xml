@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="event_hardware">#2196F3</color>  <!-- Blue -->
+    <color name="event_keyboard">#4CAF50</color>  <!-- Green -->
+    <color name="event_touch">#FF9800</color>     <!-- Orange -->
+</resources>
